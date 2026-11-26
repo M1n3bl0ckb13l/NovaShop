@@ -1,0 +1,152 @@
+/* ===== PAGINA ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #2c3331;
+}
+
+/* ===== CABECALHO ===== */
+.cabecalho {
+  color: #443535;
+  text-align: center;
+  padding: 25px;
+}
+
+.logo {
+  margin: 0;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.slogan {
+  margin: 0;
+  font-size: 16px;
+  font-style: italic;
+}
+
+/* ===== MENU ===== */
+.menu {
+  background-color: #8b5cf6;
+  text-align: center;
+  padding: 14px;
+}
+
+.menu a {
+  color: #000000;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 6px, 12px;
+}
+
+/* ===== BANNER ===== */
+.banner {
+   background-color: #facc15;
+   color: #1e293b;
+   text-align: center;
+   padding: 40px 20px;
+   margin: 20px;
+   border: 3px dashed #1e293b;
+   border-radius: 16px;
+}
+
+.botao-banner {
+  display: inline-block;
+  background-color: #facc15;
+  color: #1e293b;
+  padding: 12px 24px;
+  border-radius: 16px;
+  text-decoration: 30px, none;
+}
+
+/* ===== PRODUTOS (layout pronto) ===== */
+.produtos {
+  padding: 0 20px 20px;
+}
+
+.grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;  
+  padding: 16px;  
+  border: 1px solid #cbd5e1;  
+  border-radius: 12px;  
+  text-align: center;
+}
+
+.produto-imagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: bold;
+  height: 130px;  
+  border-radius: 10px;  
+  margin-bottom: 12px;
+}
+
+.img-fone {
+  background-color: #0ea5e9;
+}
+
+.img-relogio {
+  background-color: #f97316;
+}
+
+.img-caixa {
+  background-color: #10b981;
+}
+
+.img-teclado {
+  background-color: #8b5cf6;
+}
+
+/* ===== DETALHES DOS PRODUTOS ===== */
+.preco {
+   color: #16a34a;
+   size: 22px;  
+   font-weight: bold;
+}
+
+.etiqueta {
+  display: inline-block;
+    background-color: #e11d48;  
+    color: #ffffff;  
+    size: 12px;  
+    font-weight: bold;  
+    padding: 5px 10px;  
+    border-radius: 6px;  
+    margin-bottom: 10px;
+}
+
+.botao-comprar {
+  display: inline-block;
+    background-color: #1e293b;  
+    color: #ffffff;  
+    padding: 10px 24px;  
+    border-radius: 8px;  
+    text-decoration: none;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+    background-color: #1e293b;  
+    color: #cbd5e1;  
+    text-align: center;  
+    padding: 20px;  
+    margin-top: 30px;
+}
+
+/* ===== RESPONSIVO (pronto) ===== */
+@media (max-width: 600px) {
+  .banner h2 {
+    font-size: 22px;
+  }
+}
